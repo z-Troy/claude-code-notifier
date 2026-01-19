@@ -1,0 +1,15 @@
+# Empty/temporary files
+nul
+
+# User-specific configuration
+.claude/settings.local.json
+
+# Log files
+.claude/logs/
+
+# Symbolic links
+:USERPROFILE/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
